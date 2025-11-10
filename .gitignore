@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Models / artifacts / caches
+*.pt
+*.pth
+*.joblib
+.cache/
+.hf_cache/
+
+# Gradio / temp
+gradio_cached_examples/
+*.log
